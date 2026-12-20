@@ -40,6 +40,7 @@ Main group: [[dandeneau-lab]].
 
 ## Related ideas
 
+- [[embodied-loving-kindness-imagery]]
 - [[effortless-prosociality-and-cognitive-habits]]
 - [[meditation-and-thought-suppression]]
 - [[meditation-and-bystander-effect]]

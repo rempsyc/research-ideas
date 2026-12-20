@@ -24,6 +24,7 @@ Useful ways to browse:
 
 Good candidates for further development:
 
+- [[embodied-loving-kindness-imagery]]
 - [[dream-behavior-and-waking-behavior]]
 - [[effortless-prosociality-and-cognitive-habits]]
 - [[self-control-and-prejudice]]

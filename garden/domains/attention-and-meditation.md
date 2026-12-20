@@ -24,6 +24,7 @@ Current projects:
 
 Starting points:
 
+- [[embodied-loving-kindness-imagery]]
 - [[introspective-report-training]]
 - [[meditation-and-thought-suppression]]
 - [[mind-wandering-and-self-regulation-resources]]

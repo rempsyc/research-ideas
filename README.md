@@ -39,6 +39,8 @@ https://rempsyc.github.io/research-ideas/
 
 ## Adding a garden note
 
+For deciding when and how to preserve an idea from a conversation, follow [the idea capture protocol](IDEA-CAPTURE.md). Capture promising questions as small seeds before they become full proposals.
+
 Add public exploratory Markdown notes to `garden/`. Use `quartz: true` in the note front matter to include the note in the Quartz graph, or `quartz: false` to keep it out of the Quartz build.
 
 Example:
