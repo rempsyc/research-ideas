@@ -1,14 +1,17 @@
 import { PageLayout, SharedLayout } from "./quartz/cfg"
 import * as Component from "./quartz/components"
 
+const repository = "https://github.com/rempsyc/research-ideas"
+
 // components shared across all pages
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
   header: [],
   afterBody: [],
   footer: Component.Footer({
+    sourceBaseUrl: `${repository}/blob/main/garden/`,
     links: {
-      GitHub: "https://github.com/jackyzha0/quartz",
+      "Site repository": repository,
       "Discord Community": "https://discord.gg/cRFFHYye7t",
     },
   }),
