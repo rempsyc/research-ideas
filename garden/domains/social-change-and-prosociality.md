@@ -24,6 +24,7 @@ Starting points:
 - [[wise-interventions-and-small-effects]]
 - [[moral-nudges-and-prosociality]]
 - [[effortless-prosociality-and-cognitive-habits]]
+- [[robust-prosociality-commitment-and-adaptive-skill]]
 - [[cognitive-effort-to-help]]
 - [[meditation-and-bystander-effect]]
 - [[greenery-health-and-crime]]

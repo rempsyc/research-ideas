@@ -25,5 +25,6 @@ A personal reflection on effort, self-transformation, intelligence, and the poss
 - [[belief-identity-and-personality]]
 - [[agency-guilt-and-positive-psychology]]
 - [[control-of-experience-and-self-determination-theory]]
+- [[transformational-reappraisal-and-acceptance]]
 
 [Read the post](https://medium.com/@rempsyc/how-i-became-intelligent-a95bc08c6290).

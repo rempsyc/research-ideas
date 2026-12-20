@@ -23,6 +23,12 @@ The theoretical spine is that self-control is useful for inhibiting urges in the
 
 Put differently: the question is not only how people resist unwanted impulses, but how they become the kind of people whose automatic tendencies are more aligned with their reflective values.
 
+## Developing this account
+
+[[robust-prosociality-commitment-and-adaptive-skill]] develops a more specific distinction between autonomous commitment and learned enactment, including why fluent routines may fail when recipient needs change. It also separates reduced motivational conflict from diagnostic deliberation and actual recipient benefit. The shared-disposition prediction and relevant contrary evidence are developed in [[dream-behavior-and-waking-behavior]].
+
+The resource language below describes the historical candidate account; a single depleted willpower resource is not an established premise. Load, stress, fatigue, and intoxication must be distinguished rather than assumed to reveal the same underlying disposition.
+
 ## Core model
 
 - Automatic processes influence thoughts, emotions, desires, and behavior.

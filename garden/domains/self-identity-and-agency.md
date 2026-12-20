@@ -27,3 +27,4 @@ Starting points:
 - [[placebo-belief-and-social-psychology]]
 - [[psychological-need-for-progress]]
 - [[mapping-as-metacognitive-practice]]
+- [[transformational-reappraisal-and-acceptance]]

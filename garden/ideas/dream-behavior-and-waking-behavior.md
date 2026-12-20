@@ -19,6 +19,28 @@ Do people's behaviors in dreams correspond to their waking behavior, implicit at
 
 This idea is a more concrete version of [[dreams-as-low-control-observation]]. The core question is not whether particular dream events are common. It is whether a person's reaction in a dream situation predicts how they react in a meaningfully similar waking situation.
 
+## A specific prediction: implicit responding and dream behavior
+
+The spontaneous-self account proposes that context-sensitive dispositions or representations contribute both to indirect waking-task responses and to the dreamer's behavior. A testable implication is that a matched implicit tendency should predict corresponding choices in dreams when relevant opportunities occur. This is more specific than a general claim that dreams reflect waking life.
+
+For example, distinguish initiating aggression from defending against an attack, and choosing to help from merely witnessing suffering. A dream without a relevant opportunity should not count as a refusal. Compare implicit measures with explicit attitudes rather than assuming implicit measures must be superior.
+
+### Evidence and precedents
+
+- [Naudszus, Altmann, and Roth (2024)](https://doi.org/10.1016/j.actpsy.2024.104582) examined 1,359 dreams from 85 participants. They predicted stronger links with implicit than explicit self-esteem, but their main results favored explicit measures rather than the expected implicit relationship. This challenges an automatic equation between unconscious dream generation and implicit measurement; it is not a direct test of prosocial choices.
+- [Langens (2007)](https://journals.sagepub.com/doi/abs/10.2190/ic.26.4.b) found that presleep goal elaboration increased goal-related dreaming, especially when goals matched implicit motives. Implicit motives measured through a TAT-like task are distinct from implicit attitudes, and goal content is distinct from behavior.
+- [Domhoff (2017)](https://www.dreamresearch.adamschneider.net/Library/domhoff_2017.html) provides a continuity account in which waking conceptions and concerns are enacted in dreams. It does not establish a single mechanism shared with IAT performance.
+
+The targeted literature search did not locate a direct test of implicit prosocial or aggressive attitudes against corresponding dreamer choices. This is not a claim of demonstrated novelty or an exhaustive review.
+
+### Small next step
+
+Check the closest studies and the validity of one domain-matched implicit measure before designing a pilot. A diary study could combine repeated reports, coders blind to waking measures, and explicit-attitude comparisons. Estimate uncertainty at the participant level or use an appropriate multilevel model; many dreams are not many independent people. Assess coding reliability, relevant opportunities, recall, and report length.
+
+A positive association would support convergence, not prove one underlying spontaneous self: common experiences and reporting processes remain alternatives. A sufficiently precise null with reliable, well-matched measures would challenge the shared-disposition prediction. Dreams should not be used to diagnose moral character.
+
+Related extension: [[robust-prosociality-commitment-and-adaptive-skill]].
+
 ## Core challenge
 
 The hardest methodological problem is coding dream behavior in a standardized, reproducible way. Global ratings such as "how violent was this dream?" may be too subjective. Existing dream-content systems are useful, but this project needs special attention to what the dreamer did in the situation.

@@ -27,6 +27,7 @@ Good candidates for further development:
 - [[embodied-loving-kindness-imagery]]
 - [[dream-behavior-and-waking-behavior]]
 - [[effortless-prosociality-and-cognitive-habits]]
+- [[robust-prosociality-commitment-and-adaptive-skill]]
 - [[self-control-and-prejudice]]
 - [[mapping-as-metacognitive-practice]]
 - [[breath-focus-and-creativity]]

@@ -32,3 +32,4 @@ Starting points:
 - [[mindfulness-and-interpersonal-perception]]
 - [[breath-focus-and-creativity]]
 - [[attention-training-judgment-character-and-will]]
+- [[transformational-reappraisal-and-acceptance]]
