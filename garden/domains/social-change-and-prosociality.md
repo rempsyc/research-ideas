@@ -24,6 +24,7 @@ Starting points:
 - [[values-change-and-social-transformation]]
 - [[wise-interventions-and-small-effects]]
 - [[moral-nudges-and-prosociality]]
+- [[when-a-certain-rescue-feels-uncertain]]
 - [[effortless-prosociality-and-cognitive-habits]]
 - [[robust-prosociality-commitment-and-adaptive-skill]]
 - [[cognitive-effort-to-help]]
