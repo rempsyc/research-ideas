@@ -20,6 +20,7 @@ This domain gathers notes about prosocial behavior, moral habits, identity expan
 Starting points:
 
 - [[identity-expansion-and-social-change]]
+- [[self-world-proximity]]
 - [[values-change-and-social-transformation]]
 - [[wise-interventions-and-small-effects]]
 - [[moral-nudges-and-prosociality]]
